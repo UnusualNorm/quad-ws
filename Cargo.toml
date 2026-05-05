@@ -1,0 +1,8 @@
+[package]
+name = "quad-ws"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sapp-jsutils = "0.1.7"
+tungstenite = "0.29.0"
